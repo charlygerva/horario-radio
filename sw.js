@@ -1,4 +1,4 @@
-// Service worker de Horario Radio (v4)
+// Service worker de Horario Radio (v5)
 // La app abre al instante con lo guardado en el celular (no espera a internet).
 // Cuando hay versión nueva, se bajan solo los archivos que cambiaron.
 const CACHE = "horario-radio";
@@ -8,7 +8,7 @@ const FILES = {
  "icono-512.png": "00d2cb79a3",
  "icono-apple-180.png": "8737ab6e54",
  "icono-maskable-512.png": "d89e93c881",
- "index.html": "542a27cddc",
+ "index.html": "7774e1fc07",
  "manifest.webmanifest": "33c8c7c329",
  "recursos.bin": "ee28a12553"
 };

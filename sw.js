@@ -8,7 +8,7 @@ const FILES = {
  "icono-512.png": "00d2cb79a3",
  "icono-apple-180.png": "8737ab6e54",
  "icono-maskable-512.png": "d89e93c881",
- "index.html": "4eb6ad9345",
+ "index.html": "b2b8ca96c6",
  "manifest.webmanifest": "33c8c7c329",
  "recursos.bin": "ee28a12553"
 };
